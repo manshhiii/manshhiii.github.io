@@ -1,0 +1,24 @@
+// =============================================================================
+//  SITE: what every page shares
+//
+//  The name and role in the header, the links used by every "Email",
+//  "LinkedIn" and "Download CV" button, and the line in the footer.
+//
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  "name":     "Manashi Bhattarai",
+  "initials": "MB",                        // the round mark beside the name
+  "role":     "Law graduate",              // the line under the name; change it when your title changes
+  "location": "Kathmandu Valley, Nepal",
+
+  // ---- Links ----------------------------------------------------------------
+  // Leave a link empty ("") and its buttons disappear from every page.
+  "email":    "manshiibhattarai@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/manshhiii/",
+  "cv":       "update/Manashi-Bhattarai-CV.pdf",
+
+  // ---- Footer ---------------------------------------------------------------
+  "footerLine": "Law graduate working on gender justice, reproductive rights and access to justice in Nepal."
+}

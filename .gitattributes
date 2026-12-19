@@ -1,0 +1,4 @@
+# The content files hold notes (// and /* */). This tells GitHub to read them
+# as "JSON with Comments", so the notes are not marked as mistakes.
+update/*.json linguist-language=JSON-with-Comments
+update/pages/*/page.json linguist-language=JSON-with-Comments

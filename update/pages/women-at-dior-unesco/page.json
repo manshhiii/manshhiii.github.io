@@ -1,0 +1,69 @@
+// =============================================================================
+//  WOMEN@DIOR & UNESCO MENTORSHIP PROGRAMME: its own page
+//
+//  The heading of this page (the years, the title, the role and the summary)
+//  comes from the first block of "programmes" in update/leadership.json, so
+//  it is typed once. This file adds the facts and the sections under it.
+//
+//  The Echo Collective card is filled from update/echo-collective.json.
+//  The programme overview follows the programme's own website,
+//  womenatdior.com. Check the figures there before changing them.
+//
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  "facts": [
+    { "label": "Cohort",        "value": "2026 to 2027" },
+    { "label": "Run by",        "value": "Dior, with UNESCO" },
+    { "label": "Running since", "value": "2017" },
+    { "label": "Group project", "value": "Echo Collective" }
+  ],
+
+  "sections": [
+    {
+      "type":  "text",
+      "title": "Programme overview",
+      "text": [
+        "Women@Dior & UNESCO is an international mentorship and education programme for young women. Dior launched it in 2017 and joined UNESCO's Global Education Coalition in 2020. It has since supported over 2,500 young women from more than 60 countries.",
+        "Mentees are students in their final undergraduate year or in postgraduate study, chosen from fields that range from business and engineering to art and international relations. The programme runs alongside their studies for a year."
+      ]
+    },
+
+    {
+      "type":  "tags",
+      "title": "The five values",
+      "intro": "The courses and the mentoring are built around these.",
+      "items": ["Self-care and self-awareness", "Autonomy", "Creativity", "Inclusion", "Sustainable development"]
+    },
+
+    {
+      "type":  "cards",
+      "title": "How the year works",
+      "items": [
+        { "title": "Mentoring",          "text": "Each mentee is matched with a mentor who works at Dior. I work one to one with mine through the year." },
+        { "title": "Education platform", "text": "Online courses led by professors and leaders from partner institutions, with interviews from guest speakers." },
+        { "title": "Dream for Change",   "text": "After the courses, mentees form international teams and design a project that supports girls and young women." },
+        { "title": "Community",          "text": "A network of mentees and mentors around the world, with online and in-person events." }
+      ]
+    },
+
+    {
+      "type":  "text",
+      "title": "The coursework",
+      "text": [
+        "The e-learning is a full course of study: online classes on the programme's education platform, with exams. The courses cover gender parity, women's leadership and how to build a sustainable and responsible future."
+      ]
+    },
+
+    // "type": "echo" shows the card that opens the Echo Collective page.
+    {
+      "type":  "echo",
+      "title": "Our Dream for Change project"
+    }
+  ],
+
+  "links": [
+    { "label": "The Women@Dior & UNESCO programme website", "url": "https://womenatdior.com/" }
+  ]
+}

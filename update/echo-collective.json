@@ -1,0 +1,133 @@
+// =============================================================================
+//  ECHO COLLECTIVE
+//
+//  The project page (echo-collective.html). It is not in the menu. It opens
+//  from the Echo Collective feature on the Home page and from the Women@Dior
+//  & UNESCO card on the Leadership page. Both of those cards read "label",
+//  "title", "tagline", "short" and the first slide from this file.
+//
+//  Slides are pictures in update/echo-collective/. To change one, replace the
+//  file. To add one, save it there and add a line to "slides".
+//
+//  Team members are not named anywhere on this page.
+//
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  "label":   "Women@Dior & UNESCO, Dream for Change 2026",
+  "title":   "Echo Collective",
+  "tagline": "Every story deserves an echo.",
+
+  // Shown on the Home and Leadership cards.
+  "short": "Safe, moderated online storytelling circles for teenage girls. A team proposal from the Women@Dior & UNESCO Dream for Change 2026 programme.",
+
+  // ---- Top of the project page -----------------------------------------------
+  "summary": [
+    "Echo Collective is a proposal for safe, moderated online storytelling circles for teenage girls. I developed it with an international team in the Women@Dior & UNESCO Dream for Change 2026 programme.",
+
+    "Girls join closed circles of 10 to 15 peers through schools, libraries or youth organisations, with their own and a parent's consent. Each week a trained facilitator sets a theme. Girls respond under a nickname through writing, drawing or poetry, then read and answer one another's stories."
+  ],
+
+  "facts": [
+    { "label": "Programme", "value": "Women@Dior & UNESCO, Dream for Change 2026" },
+    { "label": "Theme",     "value": "Dimension 4: Creative Expression, Voice & Artistic Freedom" },
+    { "label": "Team",      "value": "Members in South Korea, Australia, Nepal and Kazakhstan" },
+    { "label": "Stage",     "value": "Proposal. The first step is one pilot circle with a local partner." }
+  ],
+
+  // Her part in the team. While this is empty, nothing is shown.
+  "myRole": "",
+
+  // ---- Slides ------------------------------------------------------------------
+  "slidesNote": "From our team presentation, November 2026. Select a slide to enlarge it.",
+  "slides": [
+    {
+      "file":    "update/echo-collective/slide-1.jpg",
+      "caption": "The mission",
+      "alt":     "Opening slide. The Echo Collective logo, the line \"safe online storytelling circles for teenage girls\" and the mission statement."
+    },
+
+    {
+      "file":    "update/echo-collective/slide-2.jpg",
+      "caption": "The challenge",
+      "alt":     "Slide titled The Challenge, with findings from seven informal interviews and three anonymous accounts from girls aged 15 and 16."
+    },
+
+    {
+      "file":    "update/echo-collective/slide-3.jpg",
+      "caption": "The solution",
+      "alt":     "Slide titled The Solution, with the five design principles and the three steps of a circle."
+    },
+
+    {
+      "file":    "update/echo-collective/slide-4.jpg",
+      "caption": "The vision",
+      "alt":     "Slide titled The Vision, with the plan to pilot, expand and connect circles and how the team will measure it."
+    }
+  ],
+
+  // ---- The problem ---------------------------------------------------------------
+  "problem": {
+    "title": "Teenage girls lack trusted spaces where they can express themselves freely, without fear of judgment, harassment or exposure.",
+    "text":  "Existing spaces, at school and online, rarely offer the privacy, trust and freedom from judgment that girls need to express themselves creatively and connect with their peers. Our design starts from what girls told us in a small round of interviews.",
+    "findings": [
+      { "figure": "6 of 7", "text": "hold back their honest views" },
+      { "figure": "4 of 7", "text": "worry about privacy" },
+      { "figure": "5 of 7", "text": "express themselves creatively" },
+      { "figure": "7 of 7", "text": "are open to joining a circle" }
+    ],
+    "note": "From 7 informal interviews with girls aged 14 to 16 in 4 countries, November 2026. Names withheld."
+  },
+
+  // ---- How a circle works --------------------------------------------------------
+  "steps": [
+    {
+      "title": "Join through a trusted partner",
+      "text":  "Girls are invited through schools, libraries or youth organisations into a closed circle of 10 to 15 peers, with both their own and a parent's consent."
+    },
+
+    {
+      "title": "Read, create, respond",
+      "text":  "Each week a trained facilitator offers a theme, from everyday joys to the issues that matter to them. Girls respond through writing, drawing, poetry or any creative form, under a nickname."
+    },
+
+    {
+      "title": "Be heard",
+      "text":  "Girls read one another's stories and respond with care, and find that their experiences are shared."
+    }
+  ],
+
+  // ---- What the girls asked for --------------------------------------------------
+  "principles": [
+    { "title": "Anonymous",  "text": "Nicknames, and no identifying details of incidents." },
+    { "title": "Creative",   "text": "Drawing, writing, poetry or any other form." },
+    { "title": "Supported",  "text": "Facilitators connect. They do not counsel or judge." },
+    { "title": "Private",    "text": "No story is shared without consent." },
+    { "title": "Girls only", "text": "Invite-only, closed circles through trusted partners." }
+  ],
+
+  // ---- The plan ------------------------------------------------------------------
+  "plan": [
+    { "title": "Pilot",   "text": "Launch one circle, test the safeguarding model and refine it with the girls' feedback." },
+    { "title": "Expand",  "text": "Open circles in each team member's city, adapted to local context and language." },
+    { "title": "Connect", "text": "Link the circles into a network where girls read and respond to stories from other countries." }
+  ],
+
+  // ---- What we hope changes ------------------------------------------------------
+  "changes": [
+    { "title": "From isolation to belonging", "text": "Girls discover that their experiences are shared." },
+    { "title": "From silence to voice",       "text": "Girls gain confidence to express themselves, in the circle and beyond." },
+    { "title": "From awareness to action",    "text": "Girls recognise unfair norms and imagine change together." }
+  ],
+
+  "measures": [
+    "Number of active circles",
+    "Participation",
+    "Return rate",
+    "Girls' confidence in expressing their views, before and after"
+  ],
+
+  // ---- Why it matters to me ------------------------------------------------------
+  "connection": "For me, the project follows from my dissertation on online harassment of women and from the workshops I have coordinated, which make room for frank talk about subjects that are often treated as taboo."
+}

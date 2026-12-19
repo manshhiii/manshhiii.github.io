@@ -1,0 +1,26 @@
+// =============================================================================
+//  CONTACT PAGE
+//
+//  The words on the Contact page. The email address, the LinkedIn link and
+//  the CV file are in site.json, because every page uses them.
+//
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  "title": "Get in touch",
+  "lead":  "I am glad to hear about postgraduate programmes, fellowships, research and legal work, in Nepal or abroad.",
+
+  "intro": "Email is the best way to reach me. You can also find me on LinkedIn, and my CV is here to download.",
+
+  // ---- What I am open to ------------------------------------------------------
+  "openTo": [
+    "Postgraduate legal studies and scholarships",
+    "Fellowships and leadership programmes",
+    "Research on gender justice, reproductive rights and cyber law",
+    "Legal and policy work, in Nepal and abroad"
+  ],
+
+  // The subject line that is filled in when someone presses "Email me".
+  "emailSubject": "Hello, from your website"
+}

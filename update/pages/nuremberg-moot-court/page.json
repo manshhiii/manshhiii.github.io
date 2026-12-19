@@ -1,0 +1,78 @@
+// =============================================================================
+//  NUREMBERG MOOT COURT 2024: its own page
+//
+//  The heading of this page (the label, the title, the place and the summary)
+//  comes from "moot" in update/experience.json, so it is typed once. This
+//  file adds the cover picture, the facts, the sections and the links.
+//
+//  The pictures sit in this folder and are named by file name only. Other
+//  people in the pictures are not named, in captions or anywhere else.
+//
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  // The picture beside the heading.
+  "cover": {
+    "file":    "courtroom-600.jpg",
+    "caption": "In Courtroom 600, 25 July 2024",
+    "alt":     "Manashi standing in front of the judges' bench in a wood-panelled courtroom."
+  },
+
+  "facts": [
+    { "label": "Dates",      "value": "24 to 27 July 2024" },
+    { "label": "Edition",    "value": "Twelfth" },
+    { "label": "Organisers", "value": "International Nuremberg Principles Academy and FAU Erlangen-Nürnberg" },
+    { "label": "Field",      "value": "144 students from 37 universities in 25 countries" }
+  ],
+
+  "sections": [
+    {
+      "type":  "text",
+      "title": "The competition",
+      "text": [
+        "The Nuremberg Moot Court is an international competition in international criminal law. University teams argue a fictitious case before a bench that stands in for the International Criminal Court, and every team argues for both the prosecution and the defence.",
+        "The 2024 competition was the twelfth. Its oral rounds were held in Nuremberg from 24 to 27 July, with 144 students from 37 universities in 25 countries."
+      ]
+    },
+
+    {
+      "type":  "text",
+      "title": "Courtroom 600",
+      "text": [
+        "Courtroom 600 of the Nuremberg Palace of Justice is the room where the Nuremberg trials opened in 1945. The moot holds part of its programme there, and I took part in proceedings in that room with the team representing Nepal."
+      ]
+    },
+
+    {
+      "type":  "photos",
+      "title": "In Nuremberg",
+      "note":  "Select a picture to enlarge it.",
+      "items": [
+        {
+          "file":    "palace-of-justice.jpg",
+          "caption": "Outside the Palace of Justice, 24 July 2024",
+          "alt":     "Manashi standing on the pavement outside the Nuremberg Palace of Justice, a sandstone building with a red tiled roof."
+        },
+
+        {
+          "file":    "moot-banner.jpg",
+          "caption": "At the Nuremberg Moot Court 2024",
+          "alt":     "Four people in dark suits standing in front of a banner that reads Nuremberg Moot Court 2024."
+        },
+
+        {
+          "file":    "group.jpg",
+          "caption": "During the moot, 26 July 2024",
+          "alt":     "Seven people in formal dress standing in a row in a corridor."
+        }
+      ]
+    }
+  ],
+
+  // Shown under the heading "Elsewhere".
+  "links": [
+    { "label": "The organisers' report on the 2024 competition", "url": "https://www.nurembergacademy.org/about-us/news-dates/detail/950-team-from-australian-national-university-won-nuremberg-moot-court-2024" },
+    { "label": "The Nuremberg Moot Court website",               "url": "https://www.nuremberg-moot.de/" }
+  ]
+}

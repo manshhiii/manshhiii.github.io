@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manashi Bhattarai | Law graduate, Nepal Law Campus</title>
+  <meta name="description" content="Manashi Bhattarai is a law graduate of Nepal Law Campus, Tribhuvan University, working on gender justice, reproductive rights and access to justice in Nepal." />
+  <meta name="author" content="Manashi Bhattarai" />
+  <meta name="keywords" content="Manashi Bhattarai, Manshi Bhattarai, Nepal Law Campus, B.A. LL.B., gender justice Nepal, reproductive rights Nepal, cyber harassment law Nepal, Women@Dior UNESCO mentee, Echo Collective" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Manashi Bhattarai" />
+  <meta property="og:title" content="Manashi Bhattarai | Law graduate, Nepal Law Campus" />
+  <meta property="og:description" content="Manashi Bhattarai is a law graduate of Nepal Law Campus, Tribhuvan University, working on gender justice, reproductive rights and access to justice in Nepal." />
+  <!-- Link previews need the full address of the picture. Replace USERNAME once the site has its address (see README.md). -->
+  <meta property="og:image" content="https://manshhiii.github.io/assets/img/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#FAF4EA" />
+  <link rel="icon" href="assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+  <link rel="preload" href="assets/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <!-- Holds the first paint until the scripts at the end of the page have
+       run, so that a page never slides in half empty. -->
+  <link rel="expect" href="#page-end" blocking="render" />
+  <!-- Sets the slide direction for page transitions. It has to run before
+       the page is first drawn, which is why it is here and not at the end. -->
+  <script src="assets/js/motion.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <main id="content">
+    <noscript><p class="data-error">This site needs JavaScript to show its content.</p></noscript>
+
+    <!-- Top of the page: portrait, name, tagline, intro. Filled from update/home.json. -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-photo">
+          <span class="hero-block" aria-hidden="true"></span>
+          <span class="hero-sun" aria-hidden="true"></span>
+          <div class="photo-frame">
+            <img src="update/profile.jpg" alt="Portrait of Manashi Bhattarai" width="720" height="1280" fetchpriority="high" />
+          </div>
+          <div class="hero-badge" id="hero-badge" hidden></div>
+        </div>
+        <div class="hero-text enter" id="hero-text"></div>
+      </div>
+    </section>
+
+    <!-- Four highlights. -->
+    <section id="highlights-section" aria-label="Highlights">
+      <div class="wrap">
+        <ul class="highlight-list stagger" id="highlights"></ul>
+      </div>
+    </section>
+
+    <!-- Echo Collective feature. Filled from update/echo-collective.json.
+         A click anywhere on the band opens the project page. -->
+    <section class="echo-feature" id="echo-feature" aria-label="Featured project" hidden></section>
+
+    <!-- Quote. -->
+    <section class="quote-band" id="quote-section">
+      <div class="wrap">
+        <blockquote id="home-quote" data-reveal></blockquote>
+      </div>
+    </section>
+
+    <!-- Areas of focus. -->
+    <section class="section" id="focus-section">
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <span class="sec-num"><span class="dia " aria-hidden="true"></span></span>
+          <h2>Areas of focus</h2>
+          <p class="sec-intro">Five themes run through her research, court work and community programmes.</p>
+        </header>
+        <ul class="focus-grid stagger" id="focus"></ul>
+      </div>
+    </section>
+
+    <!-- Research cards. Filled from update/research.json. -->
+    <section class="section flush-top" id="papers-section">
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <span class="sec-num"><span class="dia dia-terracotta" aria-hidden="true"></span></span>
+          <h2>Research</h2>
+          <p class="sec-intro">Two studies completed in 2026 at Nepal Law Campus.</p>
+        </header>
+        <div class="paper-grid stagger" id="home-papers"></div>
+      </div>
+    </section>
+
+    <!-- The box at the bottom. -->
+    <section class="cta" id="cta-section">
+      <div class="wrap">
+        <div class="cta-box" id="home-cta" data-reveal></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/home.js"></script>
+  <div id="page-end" hidden></div>
+</body>
+</html>

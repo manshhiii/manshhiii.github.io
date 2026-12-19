@@ -1,0 +1,5 @@
+# Files that stay on your computer and are never published.
+.DS_Store
+Thumbs.db
+*.log
+GETTING-STARTED.md

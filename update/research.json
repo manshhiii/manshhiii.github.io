@@ -1,0 +1,94 @@
+// =============================================================================
+//  RESEARCH PAGE
+//
+//  One block per paper, newest first. The Research page shows each paper's
+//  summary. The Home page shows the "kind", "title" and "teaser" of the first
+//  two, so a paper is typed once, here.
+//
+//  A paper with a "page" line also has a page of its own, which opens from
+//  the "Read the full study" button. That page repeats what is here and adds
+//  the research questions, findings, recommendations and downloads from
+//  update/pages/<the page name>/page.json. Leave "page" out and the paper
+//  has no button.
+//
+//  To offer a paper for download, put the PDF in update/papers/ and type its
+//  path in "pdf", for example "update/papers/dissertation.pdf". The download
+//  button then appears on the Research page and on the paper's own page.
+//  While "pdf" is empty, the paper's own page shows the spot as
+//  "Available soon".
+//
+//  Text may hold a [link](https://example.com), **bold** and *italic*.
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+/* Template to copy. Paste it above the first paper and change the text.
+    {
+      "id":      "short-name-with-hyphens",
+      "kind":    "Article",
+      "year":    "2027",
+      "title":   "Title of the paper",
+      "teaser":  "One sentence that says what the paper asks or finds.",
+      "tags":    ["Method", "Topic"],
+      "details": [
+        { "label": "Type",      "value": "Journal article" },
+        { "label": "Published", "value": "Name of the journal, 2027" }
+      ],
+      "abstract": "About 120 words.",
+      "pdf":  "",
+      "link": "",
+      "page": "short-name-with-hyphens"
+    },
+*/
+
+{
+  "title": "Research",
+  "lead":  "Two studies, both completed in 2026 at Nepal Law Campus. The dissertation reads the law closely. The seminar study asks working women how far that law reaches them.",
+
+  "quote": "I am interested in the questions that emerge when the rights guaranteed by law meet the realities of everyday life.",
+
+  "papers": [
+
+    // ---- Dissertation -----------------------------------------------------------
+    {
+      "id":      "cyber-harassment",
+      "kind":    "Dissertation",
+      "year":    "2026",
+      "title":   "Legal Framework on Cyber Harassment against Women in Nepal: A Comparative Study with India",
+      "teaser":  "Why Nepal still prosecutes online harassment of women under a public-morality clause, and what India's law suggests it could do instead.",
+      "tags":    ["Doctrinal", "Comparative", "Cyber law"],
+      "details": [
+        { "label": "Type",       "value": "B.A. LL.B. dissertation (LAW 599)" },
+        { "label": "Completed",  "value": "July 2026" },
+        { "label": "Supervisor", "value": "Dr. Kishwor Sapkota, Assistant Professor, Nepal Law Campus" },
+        { "label": "Method",     "value": "Doctrinal and comparative (Nepal and India)" },
+        { "label": "Length",     "value": "Five chapters, about 110 pages" }
+      ],
+      "abstract": "Nepal has no law written specifically for cyber harassment against women. Cases are prosecuted under scattered provisions, chiefly Section 47 of the Electronic Transactions Act, 2063, a public-morality clause never designed for this purpose. This dissertation compares Nepal's constitutional, statutory and institutional response with India's, and reviews how courts in both countries have interpreted the law. It finds that India's offence-specific provisions, platform takedown duties and victim-centred remedies offer concrete lessons, while Nepal's courts have yet to build a consistent body of cyber harassment case law. It recommends a dedicated statute with distinct offences and graded penalties, time-bound takedown duties for platforms, wider digital forensic capacity outside Kathmandu, and a gender-focused unit within the Nepal Police Cyber Bureau.",
+      "pdf":  "",
+      "link": "",
+      "page": "cyber-harassment"
+    },
+
+    // ---- Seminar study ----------------------------------------------------------
+    {
+      "id":      "reproductive-rights-at-work",
+      "kind":    "Seminar study",
+      "year":    "2026",
+      "title":   "A Comparative Study of Access to Reproductive Rights among Government and Private-Sector Employed Women in Nepal",
+      "teaser":  "What keeps working women in Kathmandu, Bhaktapur and Kavrepalanchowk from using the reproductive rights the Constitution gives them.",
+      "tags":    ["Empirical", "Mixed methods", "Reproductive rights"],
+      "details": [
+        { "label": "Type",       "value": "Non-doctrinal seminar report" },
+        { "label": "Approved",   "value": "February 2026" },
+        { "label": "Convener",   "value": "Asst. Prof. Manisha Paudel, Director, B.A. LL.B. Programme, Nepal Law Campus" },
+        { "label": "Method",     "value": "A survey with 33 responses, focus group discussions, in-depth interviews and key informant interviews" },
+        { "label": "Study area", "value": "Kathmandu, Bhaktapur and Kavrepalanchowk" }
+      ],
+      "abstract": "Nepal's Constitution recognises reproductive health as a fundamental right, yet working women often struggle to use it. This study compares women employed in government and private jobs in Kathmandu, Bhaktapur and Kavrepalanchowk, drawing on a survey, focus group discussions, in-depth interviews and interviews with health workers, HR managers and local actors. Most women knew their rights, but heavy workloads, fear of losing pay or a job, workplace gossip and family pressure limited their use. Private-sector workers faced the sharpest gaps in maternity leave and antenatal and postnatal support.",
+      "pdf":  "",
+      "link": "",
+      "page": "reproductive-rights-at-work"
+    }
+
+  ]
+}

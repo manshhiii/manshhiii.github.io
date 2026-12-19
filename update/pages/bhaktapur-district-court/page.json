@@ -1,0 +1,68 @@
+// =============================================================================
+//  BHAKTAPUR DISTRICT COURT PLACEMENT: its own page
+//
+//  The heading of this page (the dates, the title, the court and the summary)
+//  comes from the first block of "roles" in update/experience.json, so it is
+//  typed once. This file adds the facts and the sections under it.
+//
+//  Court cases are described by type only. No party is ever named. The
+//  placement report itself names the parties, so it is not offered as a
+//  download.
+//
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  "facts": [
+    { "label": "Course",  "value": "Clinical Law III (Placement), final year of the B.A. LL.B. at Nepal Law Campus" },
+    { "label": "Length",  "value": "Four months" },
+    { "label": "Benches", "value": "All eight sitting judges" },
+    { "label": "Also in", "value": "The court's administrative section" }
+  ],
+
+  "sections": [
+    {
+      "type":  "text",
+      "title": "How the placement ran",
+      "text": [
+        "Over four months I rotated through the benches of all eight sitting judges. I also worked in the court's administrative section, under the Registrar, the Tahasildar and a Section Officer."
+      ]
+    },
+
+    {
+      "type":  "list",
+      "title": "What I drafted",
+      "items": [
+        "Orders and judgments for judges to review in civil cases: a land tenancy dispute and an easement over an access road.",
+        "Orders and judgments for judges to review in criminal cases: robbery, narcotics possession and trafficking, and a case built on digital evidence from the Cyber Bureau.",
+        "Notices and summonses.",
+        "Court orders in formal Nepali legal language, which I learned to write during the placement."
+      ]
+    },
+
+    {
+      "type":  "tags",
+      "title": "Law I worked with",
+      "intro": "Nepali statutes carry Bikram Sambat years.",
+      "items": [
+        "National Civil Code 2074",
+        "National Penal Code 2074",
+        "Criminal Procedure Code 2074",
+        "Land Act 2021",
+        "Narcotic Drugs (Control) Act 2033"
+      ]
+    },
+
+    {
+      "type":  "list",
+      "title": "In court and in the administrative section",
+      "items": [
+        "Observed hearings across all eight benches.",
+        "Observed court-referred mediation.",
+        "Prepared and verified case files.",
+        "Supported the section that enforces decrees.",
+        "Summarised the judiciary's public material on digitising case registration and tracking, for the Section Officer."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+// =============================================================================
+//  DISSERTATION ON CYBER HARASSMENT LAW: its own page
+//
+//  The heading, the facts beside it and the abstract come from this paper's
+//  block in update/research.json, so they are typed once. This file adds the
+//  sections under them.
+//
+//  The download spot at the foot of the page is filled from "pdf" in
+//  update/research.json. To offer other files as well (slides, an annex),
+//  save them in this folder and list them under "downloads" here.
+//
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  "sections": [
+    {
+      "type":  "numbered",
+      "title": "Research questions",
+      "items": [
+        "What legal and institutional frameworks govern cyber harassment against women in Nepal and India?",
+        "How have courts in each country interpreted and applied those laws?",
+        "What gaps exist in Nepal's framework?"
+      ]
+    },
+
+    {
+      "type":  "list",
+      "title": "Findings in brief",
+      "items": [
+        "Nepal relies on general laws enacted for other purposes, so Section 47 of the Electronic Transactions Act has become a catch-all with a single penalty band for very different offences.",
+        "Nepal's Supreme Court has made rights-protective rulings on privacy and intimate images, but they have not yet grown into consistent case law.",
+        "Nepal's system punishes offences but does little for victims. There is no takedown mechanism, no secure evidence storage and no dedicated victim support."
+      ]
+    },
+
+    {
+      "type":  "cards",
+      "title": "Recommendations, by audience",
+      "items": [
+        { "title": "Parliament",    "text": "A dedicated statute, or a chapter in the pending IT and Cyber Security Bill, with graded sanctions and due-diligence duties for platforms." },
+        { "title": "Government",    "text": "Provincial forensic labs, a data protection authority and public legal education." },
+        { "title": "Judiciary",     "text": "Purposive interpretation, interim takedown and evidence orders, and judicial training." },
+        { "title": "Nepal Police",  "text": "A gender-focused cyber unit and gender-sensitive training." },
+        { "title": "Civil society", "text": "Case documentation and digital literacy in schools." }
+      ]
+    },
+
+    {
+      "type":  "facts",
+      "title": "Laws compared",
+      "intro": "Nepali statutes carry Bikram Sambat years.",
+      "items": [
+        { "label": "Nepal",         "value": "Constitution of Nepal 2015, Electronic Transactions Act 2063, National Penal Code 2074 and Individual Privacy Act 2075" },
+        { "label": "India",         "value": "Information Technology Act 2000, Bharatiya Nyaya Sanhita 2023, Digital Personal Data Protection Act 2023 and the Intermediary Guidelines 2021" },
+        { "label": "International", "value": "CEDAW General Recommendations 19 and 35" }
+      ]
+    },
+
+    {
+      "type":  "list",
+      "title": "Cases discussed",
+      "items": [
+        "*Shreya Singhal v. Union of India*",
+        "*Justice K.S. Puttaswamy v. Union of India*",
+        "*State of Tamil Nadu v. Suhas Katti*",
+        "*In re Prajwala*",
+        "Decisions of the Supreme Court of Nepal on privacy and intimate images"
+      ]
+    }
+  ],
+
+  // Extra files to offer, beside the paper's own PDF. Leave "file" empty to
+  // show a spot that says "Available soon".
+  "downloads": []
+}

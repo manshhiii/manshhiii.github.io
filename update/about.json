@@ -1,0 +1,124 @@
+// =============================================================================
+//  ABOUT PAGE
+//
+//  The bio, the quick facts beside the portrait, two quotes, education,
+//  skills and interests.
+//
+//  Text may hold a [link](https://example.com), **bold** and *italic*.
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  "title": "About me",
+
+  // ---- Bio ------------------------------------------------------------------
+  // One paragraph per line. The first paragraph is set larger.
+  "bio": [
+    "I am a law graduate of Nepal Law Campus, Tribhuvan University, Nepal. Much of my academic and advocacy work comes back to one question: why do rights recognised in law so often fail to translate into meaningful protections in women's lives?",
+
+    "I have explored this question through research on cyber harassment against women and barriers to accessing reproductive rights, as well as through practical experience at the Bhaktapur District Court and SR Legal Service. I have also been involved in legal literacy programmes reaching over 500 government-school students and community initiatives addressing reproductive rights and gender-based violence.",
+
+    "In 2024, I represented Nepal at the Nuremberg Moot Court, participating in its oral rounds in Nuremberg. I am also a mentee in the Women@Dior & UNESCO Mentorship Programme (2026–2027).",
+
+    "I hope to pursue postgraduate legal studies and contribute to research, legal practice and policy reform, particularly in areas concerning women's rights, gender equality and access to justice."
+  ],
+
+  // ---- Quick facts, beside the portrait --------------------------------------
+  "facts": [
+    { "label": "Based in",  "value": "Kathmandu Valley, Nepal" },
+    { "label": "Degree",    "value": "B.A. LL.B., 2026" },
+    { "label": "Languages", "value": "English, Nepali, Hindi" },
+    { "label": "Currently", "value": "Women@Dior & UNESCO mentee" }
+  ],
+
+  // ---- In my own words -------------------------------------------------------
+  // Two quotes sit side by side. A third would wrap to a new row.
+  "quotes": [
+    "We cannot achieve gender equality while treating women's experiences as separate from the questions of law, power and justice.",
+
+    "For me, feminism also means questioning the systems and assumptions that have historically determined what women can and cannot do."
+  ],
+
+  // ---- Education -------------------------------------------------------------
+  // Newest first.
+  /* Template to copy:
+    {
+      "years": "2027–2028",
+      "title": "Name of the degree",
+      "place": "Name of the university, city",
+      "note":  "One line, or leave empty"
+    },
+  */
+  "education": [
+    {
+      "years": "2021–2026",
+      "title": "B.A. LL.B. (five-year integrated degree)",
+      "place": "Nepal Law Campus, Faculty of Law, Tribhuvan University, Kathmandu",
+      "note":  "CGPA 3.71. My final-year work was a dissertation on cyber harassment law, a seminar study on reproductive rights at work, and a clinical placement at the Bhaktapur District Court."
+    },
+
+    {
+      "years": "2019",
+      "title": "Grade 12, National Examination Board (NEB), Science stream",
+      "place": "Trinity International College",
+      "note":  ""
+    },
+
+    {
+      "years": "2017",
+      "title": "Secondary Education Examination",
+      "place": "Bagmati Boarding Higher Secondary School",
+      "note":  ""
+    }
+  ],
+
+  // ---- Skills ----------------------------------------------------------------
+  // Three groups sit in a row.
+  "skills": [
+    {
+      "title": "Research",
+      "items": [
+        "Doctrinal and comparative analysis of statutes and case law in Nepal and India",
+        "Surveys, focus group discussions, in-depth interviews and key informant interviews",
+        "Bluebook (21st edition) and APA (7th edition) citation"
+      ]
+    },
+
+    {
+      "title": "Drafting and court practice",
+      "items": [
+        "Court orders and judgments, including in formal Nepali",
+        "Notices, summonses and case files",
+        "Legal documents for women migrant workers",
+        "Moot memorials (Best Memorial, NSU Moot Court 2023)"
+      ]
+    },
+
+    {
+      "title": "Advocacy and organising",
+      "items": [
+        "International moot advocacy (Nuremberg 2024)",
+        "Competitive public speaking (national finalist, 2023)",
+        "Planning and running workshops and events from start to finish",
+        "Bringing together lawyers, survivors, faculty and community partners"
+      ]
+    }
+  ],
+
+  // ---- Interests -------------------------------------------------------------
+  "researchInterests": [
+    "Women's rights",
+    "Gender equality",
+    "Reproductive justice",
+    "Cyber harassment and gender-based violence",
+    "Human rights"
+  ],
+
+  "longTermInterests": [
+    "Litigation",
+    "Academia and research",
+    "Gender justice",
+    "Civic engagement",
+    "Diplomacy"
+  ]
+}

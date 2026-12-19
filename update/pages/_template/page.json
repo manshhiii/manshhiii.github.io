@@ -1,0 +1,87 @@
+// =============================================================================
+//  TEMPLATE FOR AN ITEM'S OWN PAGE
+//
+//  To give an item a page:
+//    1. Copy this folder and rename the copy, for example "nsu-moot-court".
+//       Use lower-case letters, digits and hyphens.
+//    2. In the item's entry in update/research.json, update/experience.json
+//       or update/leadership.json, add the line  "page": "nsu-moot-court"
+//    3. Fill in this file and save pictures and PDFs beside it.
+//
+//  The heading of the page (label, title, the line under it and the summary)
+//  comes from the item's entry, so it is not typed again here. Everything in
+//  this file is optional. Until the file holds a section, a cover picture, a
+//  download or a link, the page says it is under construction.
+//
+//  Pictures and PDFs are named by file name only, because they sit in the
+//  same folder as this file.
+//
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  // The picture beside the heading. Leave "file" empty and the facts sit
+  // there instead. "alt" is one sentence that describes the picture for
+  // someone who cannot see it.
+  "cover": { "file": "", "caption": "", "alt": "" },
+
+  // Short facts, each with a label and a value, for example
+  //   { "label": "Dates", "value": "3 to 5 March 2027" },
+  // With a cover picture they form a band under the heading.
+  "facts": [
+  ],
+
+  // The body of the page. Copy sections from the examples below into this
+  // list, in the order they should appear, with a comma between them.
+  "sections": [
+  ],
+
+  // Files to offer, for example
+  //   { "title": "Written memorial", "note": "PDF, 24 pages", "file": "memorial.pdf" },
+  // A download whose "file" is empty is shown as a spot that says
+  // "Available soon".
+  "downloads": [
+  ],
+
+  // Links to other websites, shown under the heading "Elsewhere", for example
+  //   { "label": "The organisers' website", "url": "https://example.com" },
+  "links": [
+  ]
+}
+
+/* The kinds of section. Each has a "type" and a "title", and may also carry
+   "intro", a small line shown under its title.
+
+    Paragraphs:
+    { "type": "text", "title": "A heading", "text": ["First paragraph.", "Second paragraph."] },
+
+    A list with diamond bullets:
+    { "type": "list", "title": "A heading", "items": ["First point.", "Second point."] },
+
+    A numbered list:
+    { "type": "numbered", "title": "A heading", "items": ["First.", "Second."] },
+
+    Small cards, each with a title and a line of text:
+    { "type": "cards", "title": "A heading", "items": [
+        { "title": "Card title", "text": "Card text." }
+    ] },
+
+    Rows of label and value:
+    { "type": "facts", "title": "A heading", "items": [
+        { "label": "Label", "value": "Value" }
+    ] },
+
+    Pill tags:
+    { "type": "tags", "title": "A heading", "items": ["First", "Second"] },
+
+    A quotation:
+    { "type": "quote", "title": "", "text": "The words.", "by": "Who said them" },
+
+    Pictures. Selecting one opens it large:
+    { "type": "photos", "title": "A heading", "note": "Select a picture to enlarge it.", "items": [
+        { "file": "photo-1.jpg", "caption": "Where and when", "alt": "What the picture shows." }
+    ] },
+
+    The card that opens the Echo Collective page:
+    { "type": "echo", "title": "Our project" }
+*/

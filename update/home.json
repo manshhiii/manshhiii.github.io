@@ -1,0 +1,101 @@
+// =============================================================================
+//  HOME PAGE
+//
+//  The top of the page, the four highlights, the quote, the areas of focus
+//  and the box at the bottom.
+//
+//  Two parts of the Home page are filled from other files, so that nothing is
+//  typed twice:
+//    - the Echo Collective feature comes from echo-collective.json
+//    - the research cards come from research.json
+//
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  // ---- Top of the page ------------------------------------------------------
+  "eyebrow": "Law graduate, Kathmandu Valley, Nepal",
+  "tagline": "Closing the gap between rights on paper and rights in practice.",
+  "intro":   "Manashi Bhattarai is a law graduate of Nepal Law Campus, Tribhuvan University, working on gender justice, reproductive rights and access to justice in Nepal. She is a mentee in the 2026 to 2027 Women@Dior & UNESCO Mentorship Programme.",
+
+  // The small card that sits on the portrait.
+  "badge": {
+    "label": "2026 to 2027",
+    "text":  "Women@Dior & UNESCO mentee"
+  },
+
+  // ---- Highlights -----------------------------------------------------------
+  // Four fit on one row. Put the ones you most want seen first.
+  // A highlight with a "page" line links to that item's own page.
+  // Use the same name as on the item's entry in the other files.
+  "highlights": [
+    {
+      "year":   "2026–27",
+      "title":  "Women@Dior & UNESCO",
+      "detail": "Mentee, Mentorship Programme",
+      "page":   "women-at-dior-unesco"
+    },
+
+    {
+      "year":   "2026",
+      "title":  "B.A. LL.B., CGPA 3.71",
+      "detail": "Nepal Law Campus, Tribhuvan University"
+    },
+
+    {
+      "year":   "2026",
+      "title":  "Forum delegate, Ottawa",
+      "detail": "Fully funded, Cultural Diplomacy and Technology Forum"
+    },
+
+    {
+      "year":   "2024",
+      "title":  "Nuremberg Moot Court",
+      "detail": "Represented Nepal in the oral rounds",
+      "page":   "nuremberg-moot-court"
+    }
+  ],
+
+  // ---- Quote ----------------------------------------------------------------
+  "quote": "The question is not simply whether women have rights, but whether they have the freedom and power to exercise them.",
+
+  // ---- Areas of focus -------------------------------------------------------
+  // "proof" is the small line at the bottom of each card: the work behind it.
+  "focus": [
+    {
+      "title": "Reproductive rights",
+      "line":  "Helping women use the reproductive rights the law already gives them.",
+      "proof": "Seminar study, Breaking the Silence workshop, Project HER"
+    },
+
+    {
+      "title": "Gender-based violence, online and offline",
+      "line":  "How the law responds to violence against women, including abuse carried out through technology.",
+      "proof": "Dissertation, a 2025 programme on gender-based violence, Nuremberg Moot Court"
+    },
+
+    {
+      "title": "Access to justice and legal literacy",
+      "line":  "Helping people know their rights and where to go for a remedy.",
+      "proof": "Legal literacy programmes in government schools, Pourakhi Nepal"
+    },
+
+    {
+      "title": "Rights of women migrant workers",
+      "line":  "Legal support before departure, during employment and on return.",
+      "proof": "Legal drafting and awareness sessions with Pourakhi Nepal"
+    },
+
+    {
+      "title": "Criminal and international criminal law",
+      "line":  "Court and moot court experience with serious crimes.",
+      "proof": "Bhaktapur District Court, Nuremberg Moot Court 2024"
+    }
+  ],
+
+  // ---- Box at the bottom ----------------------------------------------------
+  "contact": {
+    "eyebrow": "Get in touch",
+    "title":   "Open to conversations about postgraduate legal studies, fellowships, research and legal work."
+  }
+}

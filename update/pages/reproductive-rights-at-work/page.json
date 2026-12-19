@@ -1,0 +1,78 @@
+// =============================================================================
+//  SEMINAR STUDY ON REPRODUCTIVE RIGHTS AT WORK: its own page
+//
+//  The heading, the facts beside it and the abstract come from this paper's
+//  block in update/research.json, so they are typed once. This file adds the
+//  sections under them.
+//
+//  The download spot at the foot of the page is filled from "pdf" in
+//  update/research.json. To offer other files as well (the questionnaire,
+//  slides), save them in this folder and list them under "downloads" here.
+//
+//  The people who were surveyed or interviewed are never named or described
+//  in a way that could identify them.
+//
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  "sections": [
+    {
+      "type":  "numbered",
+      "title": "Research questions",
+      "items": [
+        "Are employed women aware of their reproductive rights?",
+        "Can they access services while working?",
+        "Do barriers differ between government and private employment?",
+        "Are services and workplace support adequate?"
+      ]
+    },
+
+    {
+      "type":  "facts",
+      "title": "How the study was done",
+      "items": [
+        { "label": "Survey",       "value": "A structured survey, with 33 responses analysed" },
+        { "label": "Focus groups", "value": "Two focus group discussions in each city, with 12 to 15 people in each" },
+        { "label": "Interviews",   "value": "In-depth interviews, and 7 key informant interviews with health providers, HR managers and local civil society actors" },
+        { "label": "Where",        "value": "Kathmandu Metropolitan City, Bhaktapur, and Saping Health Post in Bhumlu, Kavrepalanchowk" }
+      ]
+    },
+
+    {
+      "type":  "list",
+      "title": "Law reviewed",
+      "items": [
+        "The Constitution of Nepal",
+        "The Safe Motherhood and Reproductive Health Rights Act 2075",
+        "International human rights instruments",
+        "Landmark Nepali cases on reproductive rights"
+      ]
+    },
+
+    {
+      "type":  "list",
+      "title": "Findings in brief",
+      "items": [
+        "Most women knew their rights. Heavy workloads, fear of losing pay or a job, workplace gossip and family pressure kept them from using them.",
+        "Private-sector workers faced the sharpest gaps in maternity leave and in antenatal and postnatal support."
+      ]
+    },
+
+    {
+      "type":  "cards",
+      "title": "Recommendations",
+      "items": [
+        { "title": "Policy",   "text": "Written workplace policies on reproductive health." },
+        { "title": "Leave",    "text": "Paid maternity leave in both sectors." },
+        { "title": "Time",     "text": "Flexible hours for care and check-ups." },
+        { "title": "Space",    "text": "Private breastfeeding spaces at work." },
+        { "title": "Services", "text": "Confidential, culturally sensitive health services." }
+      ]
+    }
+  ],
+
+  // Extra files to offer, beside the paper's own PDF. Leave "file" empty to
+  // show a spot that says "Available soon".
+  "downloads": []
+}

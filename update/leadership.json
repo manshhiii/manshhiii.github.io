@@ -1,0 +1,186 @@
+// =============================================================================
+//  LEADERSHIP PAGE
+//
+//  International programmes, ongoing roles, community programmes, campus
+//  service, awards and the idea in development.
+//
+//  An entry with a "page" line opens a page of its own, and its card shows a
+//  round arrow so that visitors can tell. The page's content is in
+//  update/pages/<the page name>/. An entry without the line stays a plain
+//  card. See "An item's own page" in update/README.md.
+//
+//  Text may hold a [link](https://example.com), **bold** and *italic*.
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  "title": "Leadership and community",
+  "lead":  "Two international programmes in 2026, six years with Leo Clubs in Kathmandu, and community work on legal literacy and gender justice.",
+
+  // ---- International programmes ----------------------------------------------
+  // The first one is the large blue card. Add "project": "echo-collective" to a
+  // programme and the Echo Collective card appears inside it.
+  "programmes": [
+    {
+      "years":   "2026–27",
+      "title":   "Women@Dior & UNESCO Mentorship Programme",
+      "role":    "Mentee",
+      "text":    "A global programme for young women on leadership and gender equality. Each mentee works with a mentor from Dior, takes online courses and joins a Dream for Change group project.",
+      "project": "echo-collective",
+      "page":    "women-at-dior-unesco",
+      "pageLabel": "About the programme"
+    },
+
+    {
+      "years": "April 2026",
+      "title": "Cultural Diplomacy and Technology Forum",
+      "role":  "Fully funded delegate",
+      "text":  "An international youth forum on leadership, civic participation and global dialogue, organised by the Canadian Centre for Cultural Diplomacy (CCCD) in Ottawa on 25 April 2026. Delegates were chosen through a competitive process."
+    }
+  ],
+
+  // ---- Roles -----------------------------------------------------------------
+  // Newest first.
+  /* Template to copy:
+    {
+      "years": "2027–present",
+      "title": "Your role",
+      "place": "Name of the organisation",
+      "text":  "One or two sentences."
+    },
+  */
+  "roles": [
+    {
+      "years": "Sep 2024–present",
+      "title": "Organiser, Legal Literacy Programmes",
+      "place": "Leo Club of Kathmandu Harmony",
+      "text":  "I design and deliver legal literacy programmes in government schools. They have reached over 500 students so far, through workshops that show how legal ideas apply in everyday life."
+    },
+
+    {
+      "years": "Oct 2020–2024",
+      "title": "Content Editor",
+      "place": "Leo Club of Kathmandu Regency",
+      "text":  "Managed and edited content for the club's publications and digital channels."
+    },
+
+    {
+      "years": "2019",
+      "title": "Organising Committee member",
+      "place": "TEDxMaitighar",
+      "text":  "Helped launch the event's first edition."
+    }
+  ],
+
+  // ---- Community programmes --------------------------------------------------
+  // Cards sit three to a row. Newest first.
+  /* Template to copy:
+    {
+      "year":  "2027",
+      "title": "Name of the programme",
+      "topic": "What it was about, in a few words",
+      "role":  "Your role",
+      "text":  "One or two sentences on what you did."
+    },
+  */
+  "community": [
+    {
+      "year":  "2025",
+      "title": "Breaking the Silence",
+      "topic": "Legal literacy on reproductive rights",
+      "role":  "Programme Coordinator",
+      "text":  "Coordinated a two-day workshop that presented reproductive rights as human rights in plain language, and left room for frank community discussion of subjects often treated as taboo."
+    },
+
+    {
+      "year":  "2025",
+      "title": "Empower. Educate. Eliminate.",
+      "topic": "Gender-based violence",
+      "role":  "Programme Leader",
+      "text":  "Directed the full event and coordinated trainers, speakers and partner organisations. The programme included a panel of psychologists, lawyers, survivors and activists, and a women's self-defence session."
+    },
+
+    {
+      "year":  "2024",
+      "title": "Pourakhi Nepal",
+      "topic": "Women migrant workers",
+      "role":  "Volunteer",
+      "text":  "Drafted legal documents for Nepali women migrant workers before departure, during employment and on return, and led awareness sessions that helped workers and their families understand their rights."
+    },
+
+    {
+      "year":  "2024",
+      "title": "Project HER",
+      "topic": "Dignified menstruation",
+      "role":  "Volunteer",
+      "text":  "Taught girls in public schools about menstruation, puberty and reproductive health."
+    },
+
+    {
+      "year":  "2024",
+      "title": "Mission for Vision",
+      "topic": "Community health",
+      "role":  "Programme Coordinator",
+      "text":  "Ran a community programme offering free eye check-ups and vision care."
+    },
+
+    {
+      "year":  "2022",
+      "title": "YUWA, 16 Days of Activism",
+      "topic": "Youth against gender-based violence",
+      "role":  "Activist",
+      "text":  "Organised and moderated two events on youth engagement during the 16 Days of Activism Against Gender-Based Violence."
+    }
+  ],
+
+  // ---- Campus service at Nepal Law Campus -------------------------------------
+  "campus": [
+    {
+      "years": "2024–2026",
+      "title": "Moot Court Committee",
+      "role":  "Member",
+      "text":  "Organised inter-institutional moot court competitions, and coordinated faculty, legal professionals and participants."
+    },
+
+    {
+      "years": "2024",
+      "title": "NLC Research Colloquium",
+      "role":  "Organising committee member and rapporteur",
+      "text":  "Facilitated discussions and managed paper presentations and logistics."
+    },
+
+    {
+      "years": "2023–2024",
+      "title": "Vidhi Vichaar Committee",
+      "role":  "Member",
+      "text":  "Took part in legal discussions, research presentations and events on gender justice and reproductive rights."
+    }
+  ],
+
+  // ---- Awards ------------------------------------------------------------------
+  "awards": [
+    {
+      "years": "2023",
+      "title": "Leo Twinning Award",
+      "role":  "",
+      "text":  "For cross-club collaboration and active participation in a partner club's event."
+    },
+
+    {
+      "years": "2022",
+      "title": "Leo Award of Honor",
+      "role":  "Leo Club of Kathmandu Regency",
+      "text":  "For contribution and leadership in the Lionistic Year 2021 to 2022."
+    }
+  ],
+
+  // ---- An idea in development ----------------------------------------------------
+  // Delete this whole block, or empty the title, and the section disappears.
+  "idea": {
+    "label":   "An idea in development",
+    "title":   "Sipsamwad",
+    "meaning": "\"The dialogue of craft\"",
+    "text":    "A heritage incubator I plan to launch. It would link rural Nepali women artisans with design students and wider markets, and use intellectual property protection so that artisans own their designs and earn from them.",
+    "crafts":  ["Allo nettle weaving", "Dhaka", "Backstrap looms", "Mithila art", "Pottery"]
+  }
+}

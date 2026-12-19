@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manashi Bhattarai</title>
+  <meta name="description" content="More about one part of Manashi Bhattarai's work." />
+  <meta name="author" content="Manashi Bhattarai" />
+  <meta name="keywords" content="Manashi Bhattarai, Manshi Bhattarai, Nepal Law Campus, B.A. LL.B., gender justice Nepal, reproductive rights Nepal, cyber harassment law Nepal, Women@Dior UNESCO mentee, Echo Collective" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Manashi Bhattarai" />
+  <meta property="og:title" content="Manashi Bhattarai" />
+  <meta property="og:description" content="More about one part of Manashi Bhattarai's work." />
+  <!-- Link previews need the full address of the picture. Replace USERNAME once the site has its address (see README.md). -->
+  <meta property="og:image" content="https://manshhiii.github.io/assets/img/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#FAF4EA" />
+  <link rel="icon" href="assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+  <link rel="preload" href="assets/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <!-- Holds the first paint until the scripts at the end of the page have
+       run, so that a page never slides in half empty. -->
+  <link rel="expect" href="#page-end" blocking="render" />
+  <!-- Sets the slide direction for page transitions. It has to run before
+       the page is first drawn, which is why it is here and not at the end. -->
+  <script src="assets/js/motion.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <main id="content">
+    <noscript><p class="data-error">This site needs JavaScript to show its content.</p></noscript>
+
+    <!-- One item's own page. It opens as detail.html?id=NAME from a card on
+         Research, Experience or Leadership. The heading comes from the item's
+         entry in update/ (the one that carries "page": "NAME"). Everything
+         under it comes from update/pages/NAME/page.json. See update/README.md. -->
+    <section class="detail-hero" id="detail-hero">
+      <div class="wrap">
+        <a class="back-link" id="detail-back" href="index.html"><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> <span id="detail-back-label">Home</span></a>
+        <div class="detail-hero-grid" id="detail-hero-grid">
+          <div class="enter" id="detail-intro"></div>
+          <div id="detail-side"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facts, when the page also has a cover picture. -->
+    <section class="detail-facts-section" id="detail-facts-section" hidden>
+      <div class="wrap" id="detail-facts" data-reveal></div>
+    </section>
+
+    <!-- The sections listed in page.json, in order, then downloads and links. -->
+    <div class="detail-body" id="detail-sections"></div>
+
+    <!-- Shown when an entry points to a page that has not been written yet. -->
+    <section class="construction" id="detail-construction" hidden>
+      <div class="wrap">
+        <div class="construction-box" data-reveal>
+          <div class="construction-art" aria-hidden="true">
+            <span class="c-sun"></span>
+            <span class="c-arch"></span>
+            <span class="dia c-dia-1"></span><span class="dia dia-terracotta c-dia-2"></span><span class="dia dia-indigo c-dia-3"></span>
+          </div>
+          <div class="construction-text">
+            <p class="eyebrow">Under construction</p>
+            <h2>This page is still being written.</h2>
+            <p>The short version is above. The rest will follow soon.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary" id="construction-back" href="index.html"><span>Back to <span id="construction-back-label">Home</span></span></a>
+              <a class="btn btn-secondary" href="contact.html">Get in touch</a>
+            </div>
+          </div>
+          <div class="weave" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shown when the address names a page that does not exist. -->
+    <section class="notfound" id="detail-missing" hidden>
+      <div class="wrap">
+        <div class="ph-motif" aria-hidden="true"><span class="dia"></span><span class="dia"></span><span class="dia"></span></div>
+        <h1>This page is not here.</h1>
+        <p>The address may have changed, or there may be a typo in it. The pages below are a good place to start again.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="index.html">Go to the Home page <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn-secondary" href="research.html">Research</a>
+          <a class="btn btn-secondary" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="next-link" id="detail-next">
+      <div class="wrap">
+        <a class="next-inner lift" id="detail-next-link" href="index.html" data-reveal>
+          <p class="eyebrow">Back to</p>
+          <span class="next-a"><span id="detail-next-label">Home</span> <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/detail.js"></script>
+  <div id="page-end" hidden></div>
+</body>
+</html>

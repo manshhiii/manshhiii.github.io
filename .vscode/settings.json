@@ -1,0 +1,6 @@
+{
+  "files.associations": {
+    "**/update/*.json": "jsonc",
+    "**/update/pages/*/page.json": "jsonc"
+  }
+}

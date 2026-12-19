@@ -1,0 +1,94 @@
+// =============================================================================
+//  EXPERIENCE PAGE
+//
+//  Legal placements, the Nuremberg Moot Court block, the list of moots and
+//  competitions, and the areas of law.
+//
+//  Court cases are described by type only. No party is ever named.
+//
+//  An entry with a "page" line opens a page of its own, and its card shows a
+//  round arrow so that visitors can tell. The page's content is in
+//  update/pages/<the page name>/. An entry without the line stays a plain
+//  card. See "An item's own page" in update/README.md.
+//
+//  Text may hold a [link](https://example.com), **bold** and *italic*.
+//  Lines that begin with // are notes, like this one. The site ignores them.
+// =============================================================================
+
+{
+  "title": "Experience",
+  "lead":  "A four-month placement at the Bhaktapur District Court, five months of research at SR Legal Service, and moot courts in Nepal and Germany.",
+
+  // ---- Legal experience ------------------------------------------------------
+  // Newest first.
+  /* Template to copy:
+    {
+      "dates":   "January to June 2027",
+      "title":   "Your title",
+      "place":   "Name of the court, firm or organisation",
+      "summary": "One or two sentences on what the role was.",
+      "points":  ["One thing you did.", "Another thing you did."],
+      "tags":    ["Area", "Skill"],
+      "page":    ""
+    },
+  */
+  "roles": [
+    {
+      "dates":   "15 March to 16 July 2026",
+      "title":   "Research and Drafting Intern",
+      "place":   "Bhaktapur District Court",
+      "summary": "A clinical law placement in my final year. I rotated through the benches of all eight sitting judges and also worked in the court's administrative section.",
+      "points":  [
+        "Drafted orders and judgments for judges to review, in civil cases (land tenancy and an easement over an access road) and criminal cases (robbery, narcotics, and a case built on digital evidence from the Cyber Bureau).",
+        "Researched the law for each file, including the National Civil Code 2074, the National Penal Code 2074, the Criminal Procedure Code 2074, the Land Act 2021 and the Narcotic Drugs (Control) Act 2033.",
+        "Learned to draft court orders in formal Nepali legal language.",
+        "Observed hearings across all eight benches, and court-referred mediation.",
+        "Prepared and verified case files, drafted notices and summonses, and supported the section that enforces decrees."
+      ],
+      "tags":    ["Civil", "Criminal", "Digital evidence", "Mediation", "Drafting in Nepali"],
+      "page":    "bhaktapur-district-court"
+    },
+
+    {
+      "dates":   "15 September 2025 to 15 February 2026",
+      "title":   "Research Intern",
+      "place":   "SR Legal Service",
+      "summary": "Legal research, drafting and litigation support across active matters.",
+      "points":  [],
+      "tags":    ["Legal research", "Drafting", "Litigation support"]
+    }
+  ],
+
+  // ---- The Nuremberg block ------------------------------------------------------
+  "moot": {
+    "year":  "2024",
+    "label": "International moot court",
+    "title": "Nuremberg Moot Court",
+    "place": "Nuremberg, Germany",
+    "page":  "nuremberg-moot-court",
+    "pageLabel": "Photos and the full story",       // the words on the button
+    "text":  "I represented Nepal in the oral rounds, including proceedings in the historic Courtroom 600 at the Nuremberg Palace of Justice. The moot is run by the International Nuremberg Principles Academy and FAU Erlangen-Nürnberg. The 2024 case concerned sexual slavery as a crime against humanity."
+  },
+
+  // ---- Moots and competitions ------------------------------------------------
+  // Newest first. "detail" may be left empty.
+  /* Template to copy. Add  "page": "name"  to give one its own page.
+    { "year": "2027", "title": "Name of the competition", "result": "Result", "detail": "" },
+  */
+  "honours": [
+    { "year": "2023", "title": "NSU Moot Court Competition",             "result": "Best Memorial",   "detail": "" },
+    { "year": "2023", "title": "Free Student Union (FSU) Moot Court",    "result": "Quarter-finalist", "detail": "" },
+    { "year": "2023", "title": "National Level Open Speech Competition", "result": "Finalist",        "detail": "Represented Koshi Province." },
+    { "year": "2023", "title": "Asia Virtual Mock CLE Evidence Exclusionary Hearing Workshop", "result": "Participant", "detail": "Worked with law students from other countries on legal analysis, courtroom procedure, ethics and the rule of law." }
+  ],
+
+  // ---- Areas of law ----------------------------------------------------------
+  "areasOfLaw": [
+    "Criminal law and procedure",
+    "International criminal law",
+    "Cyber law",
+    "Reproductive health law",
+    "International human rights law",
+    "Gender justice"
+  ]
+}

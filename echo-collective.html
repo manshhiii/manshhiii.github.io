@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Echo Collective · Manashi Bhattarai</title>
+  <meta name="description" content="Echo Collective: safe, moderated online storytelling circles for teenage girls. A team proposal from the Women@Dior &amp; UNESCO Dream for Change 2026 programme." />
+  <meta name="author" content="Manashi Bhattarai" />
+  <meta name="keywords" content="Manashi Bhattarai, Manshi Bhattarai, Nepal Law Campus, B.A. LL.B., gender justice Nepal, reproductive rights Nepal, cyber harassment law Nepal, Women@Dior UNESCO mentee, Echo Collective" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Manashi Bhattarai" />
+  <meta property="og:title" content="Echo Collective · Manashi Bhattarai" />
+  <meta property="og:description" content="Echo Collective: safe, moderated online storytelling circles for teenage girls. A team proposal from the Women@Dior &amp; UNESCO Dream for Change 2026 programme." />
+  <!-- Link previews need the full address of the picture. Replace USERNAME once the site has its address (see README.md). -->
+  <meta property="og:image" content="https://manshhiii.github.io/assets/img/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#FAF4EA" />
+  <link rel="icon" href="assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+  <link rel="preload" href="assets/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <!-- Holds the first paint until the scripts at the end of the page have
+       run, so that a page never slides in half empty. -->
+  <link rel="expect" href="#page-end" blocking="render" />
+  <!-- Sets the slide direction for page transitions. It has to run before
+       the page is first drawn, which is why it is here and not at the end. -->
+  <script src="assets/js/motion.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <main id="content">
+    <noscript><p class="data-error">This site needs JavaScript to show its content.</p></noscript>
+
+    <!-- This page is not in the menu. It opens from the Echo Collective
+         feature on the Home page and from the Women@Dior & UNESCO card on the
+         Leadership page. Everything on it comes from update/echo-collective.json. -->
+    <section class="echo-hero">
+      <div class="wrap">
+        <a class="back-link" href="leadership.html"><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Leadership</a>
+        <div class="echo-hero-grid">
+          <div class="enter" id="echo-intro"></div>
+          <aside class="echo-facts" id="echo-facts" aria-label="Project facts"></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- The slides. Selecting one opens it large. -->
+    <section class="section-tight flush-top" id="slides-section">
+      <div class="wrap">
+        <div class="gallery stagger" id="gallery"></div>
+        <p class="gallery-note" id="gallery-note"></p>
+      </div>
+    </section>
+
+    <!-- The problem and what the interviews found. -->
+    <section class="section section-sand" id="problem-section">
+      <div class="wrap problem-grid" id="problem"></div>
+    </section>
+
+    <!-- How a circle works. -->
+    <section class="section" id="steps-section">
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <span class="sec-num"><span class="dia " aria-hidden="true"></span></span>
+          <h2>How a circle works</h2>
+        </header>
+        <ol class="step-grid stagger" id="steps"></ol>
+      </div>
+    </section>
+
+    <!-- Design principles. -->
+    <section class="section flush-top" id="principles-section">
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <span class="sec-num"><span class="dia dia-terracotta" aria-hidden="true"></span></span>
+          <h2>What the girls asked for</h2>
+          <p class="sec-intro">Each principle answers something we heard in the interviews.</p>
+        </header>
+        <ul class="principle-grid stagger" id="principles"></ul>
+      </div>
+    </section>
+
+    <!-- The plan. -->
+    <section class="section section-sand" id="plan-section">
+      <div class="wrap">
+        <header class="sec-head left" data-reveal>
+          <span class="sec-num"><span class="dia dia-indigo" aria-hidden="true"></span></span>
+          <h2>The plan</h2>
+          <p class="sec-intro">We start with one pilot circle of 10 to 15 girls in one of our team's cities, opened through a trusted local partner.</p>
+        </header>
+        <ol class="plan" id="plan"></ol>
+      </div>
+    </section>
+
+    <!-- What we hope changes, and how we will measure it. -->
+    <section class="section" id="changes-section">
+      <div class="wrap change-grid" id="changes"></div>
+    </section>
+
+    <!-- How the project ties to the rest of her work. -->
+    <section class="section-tight flush-top" id="connection-section">
+      <div class="wrap">
+        <div class="connection" id="connection" data-reveal></div>
+      </div>
+    </section>
+
+
+    <section class="next-link">
+      <div class="wrap">
+        <a class="next-inner lift" href="leadership.html" data-reveal>
+          <p class="eyebrow">Back to</p>
+          <span class="next-a">Leadership <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/echo-collective.js"></script>
+  <div id="page-end" hidden></div>
+</body>
+</html>
