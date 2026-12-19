@@ -64,7 +64,7 @@
         { "label": "Length",     "value": "Five chapters, about 110 pages" }
       ],
       "abstract": "Nepal has no law written specifically for cyber harassment against women. Cases are prosecuted under scattered provisions, chiefly Section 47 of the Electronic Transactions Act, 2063, a public-morality clause never designed for this purpose. This dissertation compares Nepal's constitutional, statutory and institutional response with India's, and reviews how courts in both countries have interpreted the law. It finds that India's offence-specific provisions, platform takedown duties and victim-centred remedies offer concrete lessons, while Nepal's courts have yet to build a consistent body of cyber harassment case law. It recommends a dedicated statute with distinct offences and graded penalties, time-bound takedown duties for platforms, wider digital forensic capacity outside Kathmandu, and a gender-focused unit within the Nepal Police Cyber Bureau.",
-      "pdf":  "",
+      "pdf":  "update/papers/cyber-harassment.pdf",
       "link": "",
       "page": "cyber-harassment"
     },
@@ -85,7 +85,7 @@
         { "label": "Study area", "value": "Kathmandu, Bhaktapur and Kavrepalanchowk" }
       ],
       "abstract": "Nepal's Constitution recognises reproductive health as a fundamental right, yet working women often struggle to use it. This study compares women employed in government and private jobs in Kathmandu, Bhaktapur and Kavrepalanchowk, drawing on a survey, focus group discussions, in-depth interviews and interviews with health workers, HR managers and local actors. Most women knew their rights, but heavy workloads, fear of losing pay or a job, workplace gossip and family pressure limited their use. Private-sector workers faced the sharpest gaps in maternity leave and antenatal and postnatal support.",
-      "pdf":  "",
+      "pdf":  "update/papers/reproductive-rights-at-work.pdf",
       "link": "",
       "page": "reproductive-rights-at-work"
     }
